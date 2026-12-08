@@ -1,6 +1,6 @@
 import { useLanguage } from '../i18n/LanguageContext'
 function Education() {
-  const { t } = useLanguage()
+  const { t, language } = useLanguage()
   const items = [
     {
       school: 'The University of Tokyo',
@@ -23,8 +23,8 @@ function Education() {
         {items.map((e, i) => (
           <div className="edu-item" key={i}>
             <div className="edu-left">
-              <p className="edu-school">{t(e.school)}</p>
-              <p className="edu-detail">{t(e.detail)}</p>
+              <p className="edu-school">{t(e.school)}{language === 'ja' && t(e.detail)}</p>
+              {language !== 'ja' && <p className="edu-detail">{t(e.detail)}</p>}
               <p className="edu-degree">{t(e.degree)}</p>
             </div>
             <span className="edu-period">{t(e.period)}</span>

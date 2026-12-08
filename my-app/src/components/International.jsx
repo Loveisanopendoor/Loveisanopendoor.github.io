@@ -36,7 +36,7 @@ function International() {
           <div className="intl-item" key={i}>
             <div className="intl-left">
               <p className="intl-title">{t(item.title)}</p>
-              <p className="intl-org">{t(item.org)}</p>
+              {t(item.org) !== t(item.title) && <p className="intl-org">{t(item.org)}</p>}
               <p className="intl-desc">{t(item.desc)}</p>
             </div>
             <span className="intl-year">{t(item.year)}</span>
