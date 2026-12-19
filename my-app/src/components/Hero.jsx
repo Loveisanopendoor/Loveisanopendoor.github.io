@@ -8,7 +8,7 @@ function Hero() {
       <p className="hero-sub">
         {t("Master's student at The University of Tokyo")}
         <br />
-        {t('Data Visualization · Mathematics · Arts')}
+        {t('Data Visualization · Mathematics')}
       </p>
     </section>
   )
